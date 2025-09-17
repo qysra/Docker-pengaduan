@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+    <title>Form Pengaduan</title>
+    <link rel="stylesheet" type="text/css" href="style.css" />
+</head>
+<body>
+    <div class="main_page">
+        <div class="page_header">
+            <span>Form Pengaduan</span>
+        </div>
+        <div class="content_section">
+            <div class="section_header section_header_red">
+                <div id="about"></div>
+                Sampaikan Aduan Anda
+            </div>
+            <div class="content_section_text">
+                <form id="complaintForm">
+                    <p>
+                        <label for="fullName">Nama Lengkap:</label><br />
+                        <input type="text" id="fullName" name="fullName" required />
+                    </p>
+                    <p>
+                        <label for="email">Email Aktif:</label><br />
+                        <input type="email" id="email" name="email" required />
+                    </p>
+                    <p>
+                        <label for="message">Isi Pesan:</label><br />
+                        <textarea id="message" name="message" rows="5" required></textarea>
+                    </p>
+                    <p>Pilih metode pengiriman:</p>
+                    <p>
+                        <button type="button" onclick="sendTo('server')">Kirim ke Server Lokal</button>
+                    </p>
+                    <p>
+                        <button type="button" onclick="sendTo('whatsapp')">Kirim ke WhatsApp</button>
+                    </p>
+                    <p>
+                        <button type="button" onclick="sendTo('formspree')">Kirim ke Formspree</button>
+                    </p>
+                </form>
+            </div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
